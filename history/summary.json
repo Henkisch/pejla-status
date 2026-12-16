@@ -13,7 +13,7 @@
     "time": 1632,
     "timeDay": 1367,
     "timeWeek": 1807,
-    "timeMonth": 1930,
+    "timeMonth": 1967,
     "timeYear": 1632,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 1264,
     "timeDay": 985,
     "timeWeek": 710,
-    "timeMonth": 920,
+    "timeMonth": 926,
     "timeYear": 1264,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 229,
     "timeDay": 248,
     "timeWeek": 179,
-    "timeMonth": 202,
+    "timeMonth": 204,
     "timeYear": 229,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 1452,
     "timeDay": 1223,
     "timeWeek": 1537,
-    "timeMonth": 1389,
+    "timeMonth": 1397,
     "timeYear": 1452,
     "dailyMinutesDown": {}
   },
@@ -85,7 +85,7 @@
     "time": 1097,
     "timeDay": 1194,
     "timeWeek": 1395,
-    "timeMonth": 1235,
+    "timeMonth": 1241,
     "timeYear": 1097,
     "dailyMinutesDown": {}
   },
@@ -103,7 +103,7 @@
     "time": 803,
     "timeDay": 738,
     "timeWeek": 1071,
-    "timeMonth": 912,
+    "timeMonth": 916,
     "timeYear": 803,
     "dailyMinutesDown": {}
   },
@@ -121,7 +121,7 @@
     "time": 942,
     "timeDay": 466,
     "timeWeek": 441,
-    "timeMonth": 415,
+    "timeMonth": 416,
     "timeYear": 942,
     "dailyMinutesDown": {}
   },
@@ -130,7 +130,7 @@
     "url": "https://api.skatteverket.se",
     "icon": "https://icons.duckduckgo.com/ip3/api.skatteverket.se.ico",
     "slug": "skatteverket-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -139,7 +139,7 @@
     "time": 625,
     "timeDay": 585,
     "timeWeek": 657,
-    "timeMonth": 633,
+    "timeMonth": 637,
     "timeYear": 625,
     "dailyMinutesDown": {}
   }
