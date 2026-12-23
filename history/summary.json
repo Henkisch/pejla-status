@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 1651,
     "timeDay": 1944,
-    "timeWeek": 1900,
+    "timeWeek": 1845,
     "timeMonth": 1930,
     "timeYear": 1651,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 1242,
     "timeDay": 1172,
-    "timeWeek": 965,
+    "timeWeek": 900,
     "timeMonth": 878,
     "timeYear": 1242,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 225,
     "timeDay": 160,
-    "timeWeek": 172,
+    "timeWeek": 165,
     "timeMonth": 201,
     "timeYear": 225,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 1465,
     "timeDay": 1609,
-    "timeWeek": 1581,
+    "timeWeek": 1595,
     "timeMonth": 1460,
     "timeYear": 1465,
     "dailyMinutesDown": {}
@@ -84,7 +84,7 @@
     "uptimeYear": "100.00%",
     "time": 1093,
     "timeDay": 1021,
-    "timeWeek": 1034,
+    "timeWeek": 1007,
     "timeMonth": 1218,
     "timeYear": 1093,
     "dailyMinutesDown": {}
@@ -102,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 802,
     "timeDay": 905,
-    "timeWeek": 786,
+    "timeWeek": 754,
     "timeMonth": 914,
     "timeYear": 802,
     "dailyMinutesDown": {}
@@ -120,7 +120,7 @@
     "uptimeYear": "100.00%",
     "time": 905,
     "timeDay": 490,
-    "timeWeek": 424,
+    "timeWeek": 379,
     "timeMonth": 412,
     "timeYear": 905,
     "dailyMinutesDown": {}
@@ -130,17 +130,17 @@
     "url": "https://api.skatteverket.se",
     "icon": "https://icons.duckduckgo.com/ip3/api.skatteverket.se.ico",
     "slug": "skatteverket-api",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 620,
-    "timeDay": 606,
-    "timeWeek": 568,
-    "timeMonth": 632,
-    "timeYear": 620,
+    "time": 621,
+    "timeDay": 664,
+    "timeWeek": 572,
+    "timeMonth": 635,
+    "timeYear": 621,
     "dailyMinutesDown": {}
   }
 ]
